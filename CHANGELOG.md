@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## Unreleased (2026-11-18)
+## [v0.11.2](https://github.com/somaz94/static-file-server/compare/v0.11.1...v0.11.2) (2026-12-10)
 
 ### Bug Fixes
 
@@ -17,6 +17,10 @@ All notable changes to this project will be documented in this file.
 ### Continuous Integration
 
 - enforce the 90% coverage gate and install golangci-lint v2.15.0 from its v2 module ([9520db1](https://github.com/somaz94/static-file-server/commit/9520db18965ea2aea365683d12222611b316a6cb))
+
+### Chores
+
+- bump version to v0.11.2 ([7c803b4](https://github.com/somaz94/static-file-server/commit/7c803b4bba3e68daaa4d651d69c7ba9dbe9147e3))
 
 ### Contributors
 
