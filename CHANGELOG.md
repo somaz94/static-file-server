@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased (2026-12-10)
+
+### Builds
+
+- **deps:** bump distroless/static-debian13 from `25ac8f0` to `8ce6dd8` (#15) ([#15](https://github.com/somaz94/static-file-server/pull/15)) ([f90be9c](https://github.com/somaz94/static-file-server/commit/f90be9cca7f920ce191e2ac81e3d92c71cf1ec00))
+
+<br/>
+
 ## [v0.11.2](https://github.com/somaz94/static-file-server/compare/v0.11.1...v0.11.2) (2026-12-10)
 
 ### Bug Fixes
